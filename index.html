@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tej N. Gangwar</title>
+<meta name="description" content="Tej N. Gangwar — doctoral researcher at De Montfort University working on human-centred decision intelligence, explainable AI and managerial judgement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, quiet, credible — a faculty page, not a sales page.
+   IDEA: a university research profile set like a journal title page.
+   PICTURE: one diagram of the human–AI decision loop his research studies.
+   COLOUR and TYPE: white ground, near-black ink, one deep scholarly blue, a muted rule; Source Serif 4 + Inter.
+   LAYOUT: Tianyi Peng–style sticky identity column left, research content right; stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11141a);--ink:light-dark(#16191f,#e7e9ee);--muted:light-dark(#5a6070,#9aa1b2);--rule:light-dark(#e3e5ea,#262b35);--acc:light-dark(#1d4f8c,#7fb0ec);--soft:light-dark(#f3f6fa,#171c25);--tag:light-dark(#e8eef7,#1d2635)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px);display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.side{position:sticky;top:32px;align-self:start}
+.mono{width:140px;height:140px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--bg);font:600 46px/1 "Source Serif 4",Georgia,serif;letter-spacing:.02em;margin-bottom:20px}
+.side h1{font-size:34px}
+.role{margin:10px 0 4px;font-weight:500}
+.aff{color:var(--muted);font-size:15px;margin:0}
+.aff2{color:var(--muted);font-size:14px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--rule)}
+.links{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--rule);border-radius:999px;font-size:14px;color:var(--ink)}
+.links a:hover{border-color:var(--acc);color:var(--acc);text-decoration:none}
+.nav{list-style:none;padding:0;margin:24px 0 0;font-size:14px;display:grid;gap:2px}
+.nav a{color:var(--muted);display:block;padding:3px 0}.nav a:hover{color:var(--acc)}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.side{position:static}.nav{display:flex;flex-wrap:wrap;gap:4px 16px;overflow-x:auto}.mono{width:104px;height:104px;font-size:36px}}
+</style>
+<div class="wrap">
+<aside class="side">
+  <div class="mono" aria-hidden="true">TG</div>
+  <h1>Tej N. Gangwar</h1>
+  <p class="role">Doctoral Researcher · Data Scientist · Human-Centred Decision Intelligence</p>
+  <p class="aff">Leicester Castle Business School<br>De Montfort University, Leicester, UK</p>
+  <p class="aff2">Previously Data Scientist &amp; AI Analyst, Warwick Business School, University of Warwick</p>
+  <ul class="links">
+    <li><a href="https://orcid.org/0009-0006-6509-8434">ORCID</a></li>
+    <li><a href="https://scholar.google.com/citations?user=1vllM-EAAAAJ">Google Scholar</a></li>
+    <li><a href="https://www.scopus.com/authid/detail.uri?authorId=60579862500">Scopus</a></li>
+    <li><a href="https://www.linkedin.com/in/tejgangwar/">LinkedIn</a></li>
+    <li><a href="https://github.com/tngbi">GitHub</a></li>
+    <li><a href="https://www.tng.co.in">tng.co.in</a></li>
+  </ul>
+  <p class="aff" style="margin-top:14px">tn.gangwar [at] gmail [dot] com</p>
+  <ul class="nav" aria-label="Sections">
+    <li><a href="#about">About</a></li>
+    <li><a href="#interests">Research interests</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#programme">Research programme</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Technical skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#recognition">Recognition</a></li>
+  </ul>
+</aside>
+
+<main>
+<style>
+section{padding:0 0 clamp(36px,5vw,56px)}
+section+section{border-top:1px solid var(--rule);padding-top:clamp(28px,4vw,44px)}
+h2{font-size:28px;margin-bottom:18px}
+.lede{font:500 21px/1.45 "Source Serif 4",Georgia,serif;margin:0 0 18px;max-width:62ch}
+p{max-width:68ch}
+.mission{background:var(--soft);border-radius:10px;padding:18px 22px;margin:22px 0}
+.mission b{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:4px}
+.fig{position:relative;margin:26px 0 8px;border:1px solid var(--rule);border-radius:12px;padding:18px 16px 12px;background:var(--bg)}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.fig text{font-family:Inter,system-ui,sans-serif}
+</style>
+<section id="about">
+  <h2>About</h2>
+  <p class="lede">I study how people and AI can make better decisions together when the situation is uncertain, the evidence is incomplete and someone still has to be accountable for the outcome.</p>
+  <p>I am a doctoral researcher (DBA) at Leicester Castle Business School, De Montfort University, working at the intersection of human judgement, explainable artificial intelligence (XAI), decision science and organisational strategy. My research asks when AI-generated explanations genuinely improve managerial judgement, when they invite misplaced reliance, and how the quality of a human–AI decision can be assessed independently of how convincing it sounds. I am supervised by Dr Jawad Ashraf and Dr Archie Singh Khuman.</p>
+  <p>The work grows out of nearly twenty years in industry and an engineering degree in Electronics &amp; Communication: telecommunications, enterprise business intelligence, operational analytics and AI-enabled systems in India and the United Kingdom. A recurring lesson from that career is that the data sits in the server room while the decision is taken in the boardroom, and the two rarely speak the same language. Most recently I worked as a Data Scientist and AI Analyst at Warwick Business School, building AI-enabled research applications, retrieval-augmented systems and analytical automation workflows.</p>
+  <div class="mission"><b>Research mission</b>Advancing human-centred decision intelligence by bringing together human judgement, explainable AI and trustworthy data to improve organisational decisions under uncertainty — combining AI's analytical strength with human context and accountability, not replacing one with the other.</div>
+  <figure class="fig">
+    <svg viewBox="0 0 760 250" role="img" aria-label="Diagram: evidence feeds both AI explanations and human reasoning, which meet in a managerial decision whose quality is then evaluated and fed back.">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+      <g style="color:var(--muted)" stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+        <path d="M150 112 C200 112 200 62 238 62"/>
+        <path d="M150 138 C200 138 200 188 238 188"/>
+        <path d="M402 62 C450 62 450 112 498 116"/>
+        <path d="M402 188 C450 188 450 140 498 134"/>
+        <path d="M620 160 C620 236 90 236 90 160" stroke-dasharray="5 5"/>
+      </g>
+      <rect x="20" y="92" width="130" height="66" rx="10" fill="var(--soft)" stroke="var(--rule)"/>
+      <text x="85" y="122" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Evidence</text>
+      <text x="85" y="142" text-anchor="middle" font-size="12" fill="var(--muted)">data · context</text>
+      <rect x="240" y="30" width="162" height="64" rx="10" fill="var(--tag)" stroke="var(--acc)"/>
+      <text x="321" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="var(--acc)">AI explanation</text>
+      <text x="321" y="78" text-anchor="middle" font-size="12" fill="var(--muted)">system-generated (XAI)</text>
+      <rect x="240" y="156" width="162" height="64" rx="10" fill="var(--tag)" stroke="var(--acc)"/>
+      <text x="321" y="184" text-anchor="middle" font-size="15" font-weight="600" fill="var(--acc)">Human reasoning</text>
+      <text x="321" y="204" text-anchor="middle" font-size="12" fill="var(--muted)">intuitive · analytical</text>
+      <rect x="500" y="92" width="240" height="66" rx="10" fill="var(--acc)"/>
+      <text x="620" y="121" text-anchor="middle" font-size="15" font-weight="600" fill="var(--bg)">Managerial decision</text>
+      <text x="620" y="141" text-anchor="middle" font-size="12" fill="var(--bg)">reliance · accountability</text>
+      <text x="380" y="244" text-anchor="middle" font-size="12" fill="var(--muted)">decision quality evaluated against the evidence</text>
+    </svg>
+    <figcaption>The decision loop my research examines: does an explanation, human or machine, actually justify the decision it supports?</figcaption>
+  </figure>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.card{border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+</style>
+<section id="interests">
+  <h2>Research interests</h2>
+  <div class="grid">
+    <div class="card"><h3>Human–AI collaboration</h3><p>Managerial judgement, appropriate reliance on AI advice, and cognitive biases in decision-making.</p></div>
+    <div class="card"><h3>Explainable AI</h3><p>Interpretability, transparency, trust calibration and when explanations are genuinely effective.</p></div>
+    <div class="card"><h3>Decision intelligence</h3><p>Strategic decisions under uncertainty, scenario simulation and decision-quality assessment.</p></div>
+    <div class="card"><h3>Data and decision governance</h3><p>Contextual data fitness, evidence integrity, accountability and trustworthy AI.</p></div>
+    <div class="card"><h3>Agentic AI systems</h3><p>Multi-agent orchestration, retrieval-augmented generation and meaningful human oversight.</p></div>
+    <div class="card"><h3>Responsible innovation</h3><p>Participatory inquiry, storytelling and sustainable decision-making in organisations.</p></div>
+  </div>
+</section>
+
+<style>
+.pub{padding:16px 0;border-bottom:1px solid var(--rule)}
+.pub:last-child{border-bottom:0}
+.pub h3{font-size:19px;margin-bottom:6px}
+.pub h3 a{color:var(--ink)}.pub h3 a:hover{color:var(--acc)}
+.au,.ve{margin:2px 0;font-size:15px}
+.au b{font-weight:600}
+.ve{color:var(--muted)}
+.ab{margin:8px 0 6px;font-size:15px}
+.pl{font-size:14px}
+.pl a{margin-right:12px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+</style>
+<section id="publications">
+  <h2>Selected publications</h2>
+  <article class="pub">
+    <h3><a href="https://doi.org/10.1109/ACDSA67686.2026.11467780">Explainable AI (XAI) and Human Cognition for Decision-Making in Telecom SMEs Under VUCA Conditions</a></h3>
+    <p class="au"><b>Tej N. Gangwar</b>, Jawad Ashraf, Archie Singh Khuman</p>
+    <p class="ve">IEEE International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 2026</p>
+    <p class="ab">Examines how human cognition and explainable AI relate in the decision-making of telecommunications SMEs operating under volatile, uncertain, complex and ambiguous conditions.</p>
+    <p class="pl"><a href="https://doi.org/10.1109/ACDSA67686.2026.11467780">[DOI]</a><a href="https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602261428847499">[J-GLOBAL]</a></p>
+  </article>
+  <article class="pub">
+    <h3><a href="https://doi.org/10.1109/IITCEE67948.2026.11394092">Cognitive-Ethical Decision Intelligence for SMEs in VUCA Markets Using Human-in-the-Loop XAI</a></h3>
+    <p class="au"><b>Tej N. Gangwar</b>, Jawad Ashraf, Archie Singh Khuman</p>
+    <p class="ve">IEEE International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE), January 2026</p>
+    <p class="ab">Proposes a conceptual framework linking human cognitive processes, ethical considerations and explainable AI for decision support in small and medium-sized enterprises.</p>
+    <p class="pl"><a href="https://doi.org/10.1109/IITCEE67948.2026.11394092">[DOI]</a><a href="https://www.researchgate.net/publication/401231010_Cognitive-Ethical_Decision_Intelligence_for_SMEs_in_VUCA_Markets_Using_Human-in-the-Loop_XAI">[ResearchGate]</a></p>
+  </article>
+  <p class="note">Research artefacts deposited in open repositories (DMU Open Research Archive and Zenodo) are listed separately from peer-reviewed publications under the research programme below.</p>
+</section>
+
+<style>
+.prog{width:100%;border-collapse:collapse;font-size:15px}
+.prog th{text-align:start;font-size:13px;color:var(--muted);font-weight:600;padding:8px 12px 8px 0;border-bottom:1px solid var(--rule)}
+.prog td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.prog td:first-child{font-weight:600;white-space:nowrap}
+.st{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--tag);color:var(--acc);white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--muted);font-size:13px;font-weight:500}.stack td:empty{display:none}}
+</style>
+<section id="programme">
+  <h2>Research programme</h2>
+  <p>My doctoral work is organised as a set of connected conceptual frameworks and one experimental platform. Together they address a single question: how can organisations tell the difference between an explanation that merely sounds convincing and one that actually justifies a decision?</p>
+  <table class="prog stack">
+    <thead><tr><th>Component</th><th>Focus</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Decision Intelligence System</td><td>Dashboard prototype presenting AI recommendations with explanations in telecom-SME scenarios, to evaluate design principles for accountable human–AI decisions</td><td><span class="st">Prototype</span></td></tr>
+      <tr><td>DecisionPulse</td><td>Experimental survey-and-dashboard platform comparing what managers say, what the evidence warrants and what they decide</td><td><span class="st">In development</span></td></tr>
+      <tr><td>EIARA</td><td>Five states of decision-making — Emotional, Intuitive, Analytical, Reflective and Awareness of which state one is in</td><td><span class="st">Framework</span></td></tr>
+      <tr><td>TIER</td><td>Measurement model operationalising Transparency, Interpretability, Explainability and Reliability, with validity and reliability testing in Python and R</td><td><span class="st">Framework</span></td></tr>
+      <tr><td>DMQS</td><td>Structured assessment of decision quality</td><td><span class="st">In development</span></td></tr>
+      <tr><td>DICE</td><td>Evidence integrity and completeness</td><td><span class="st">Framework · Zenodo</span></td></tr>
+      <tr><td>TRUST-CL</td><td>Trustworthy and contextually relevant data</td><td><span class="st">Framework · Zenodo</span></td></tr>
+      <tr><td>DGA</td><td>Decision Governance Architecture</td><td><span class="st">Framework</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="projects">
+  <h2>Applied AI projects</h2>
+  <p>Alongside the doctoral research I build working systems: multi-agent workflows, structured tool-calling with audit logging, retrieval-augmented generation and analytical applications.</p>
+  <div class="grid">
+    <div class="card"><h3>Explainable AI dashboard</h3><p>Interactive Python dashboard using SHAP values to show which factors drove each model prediction, so non-specialists can see why a model reached its output. <a href="https://www.tng.co.in">tng.co.in</a></p></div>
+    <div class="card"><h3>DeepGrading AI</h3><p>AI grading application for handwritten and descriptive exams, with teacher oversight. <a href="https://deepgrading.com">deepgrading.com</a></p></div>
+    <div class="card"><h3>AI Essay Analyst</h3><p>Front-end enhancements to Warwick Business School's AI essay feedback tool, improving usability and how AI feedback is presented. <a href="https://ai-essay-analyst.co.uk">ai-essay-analyst.co.uk</a></p></div>
+    <div class="card"><h3>NAND-10</h3><p>Prototype for multi-agent workflow orchestration.</p></div>
+    <div class="card"><h3>bValue One</h3><p>Agentic decision intelligence combining XAI outputs, action recommendations, simulation controls and safety-brake mechanisms, with Firestore persistence and audit logging; prototype credit-risk and fraud-detection workflows.</p></div>
+    <div class="card"><h3>Data Echoes</h3><p>Exploratory work on data-driven sustainability interventions.</p></div>
+    <div class="card"><h3>SusTelling</h3><p>Exploratory work on participatory storytelling for sustainability.</p></div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.tl li:last-child{border-bottom:0}
+.yr{color:var(--muted);font-size:14px;white-space:nowrap;padding-top:2px}
+.tl h3{font-size:18px}
+.tl .org{margin:2px 0 4px;font-weight:500;font-size:15px}
+.tl p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="experience">
+  <h2>Professional experience</h2>
+  <ul class="tl">
+    <li><span class="yr">Mar – Nov 2026</span><div><h3>Data Scientist &amp; AI Analyst</h3><p class="org">Warwick Business School, University of Warwick</p><p>Built Python AI applications combining large language models, retrieval-augmented generation and web interfaces for research and decision support; designed retrieval pipelines that tie generated output to source evidence so answers stay traceable; built validated multi-source data pipelines; enhanced the front end of the AI Essay Analyst.</p></div></li>
+    <li><span class="yr">2023 – 2025</span><div><h3>Business Intelligence &amp; Data Scientist</h3><p class="org">bValue Venture Limited, Loughborough</p><p>Reproducible Python workflows for statistical analysis and predictive modelling; ETL pipelines and dashboards for performance monitoring; machine learning use cases including anomaly detection and performance scoring.</p></div></li>
+    <li><span class="yr">2021 – 2023</span><div><h3>Data Analyst — Inventory Control &amp; Quality Assurance</h3><p class="org">Amazon UK, Derby</p><p>Analysed large-scale fulfilment-centre data for defects, anomalies and recurring error patterns; implemented validation checks and recurring root-cause reporting that drove process changes.</p></div></li>
+    <li><span class="yr">2007 – 2019</span><div><h3>Business Intelligence Analyst — Deputy Manager</h3><p class="org">Reliance Communications, India</p><p>Analysed enterprise sales, revenue, collections, churn and channel performance for senior leadership; predictive modelling and forecasting for sales and network optimisation; designed the Channel SMART commission-automation portal.</p></div></li>
+    <li><span class="yr">2005 – 2007</span><div><h3>Project Coordinator — Engineer</h3><p class="org">Bharti Airtel, India</p><p>Managed field roll-out of 70 BTS and 150 DLC, RSU, UBR and LMDS network sites, coordinating vendors and internal teams to 100% Ready-for-Service targets.</p></div></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Machine learning</h3><p>Supervised learning with scikit-learn, anomaly detection, time-series forecasting, feature engineering and model validation.</p></div>
+    <div class="card"><h3>Explainable &amp; human-in-the-loop AI</h3><p>SHAP feature attribution, explanation dashboards for non-specialists, trust calibration, human oversight and safety controls.</p></div>
+    <div class="card"><h3>LLM applications</h3><p>Retrieval-augmented generation, structured prompting, API orchestration, multi-agent workflows and audit logging.</p></div>
+    <div class="card"><h3>Data engineering &amp; tools</h3><p>Python (pandas, NumPy, scikit-learn), R, SQL, Jupyter, Git; ETL and data validation; Plotly, Streamlit, Flask.</p></div>
+    <div class="card"><h3>Statistics</h3><p>Statistical inference, regression, factor analysis, reliability testing and linear algebra.</p></div>
+    <div class="card"><h3>Research methods</h3><p>Mixed-methods design, survey psychometrics, thematic analysis, literature synthesis and IEEE technical writing.</p></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul class="tl">
+    <li><span class="yr">In progress</span><div><h3>Doctor of Business Administration (DBA)</h3><p class="org">De Montfort University, United Kingdom</p><p>Human-Centric Strategic Frameworks using Explainable AI — XAI and human judgement, trust calibration, mixed-methods design, survey psychometrics and regression modelling.</p></div></li>
+    <li><span class="yr">2015</span><div><h3>International MBA — Entrepreneurship &amp; Leadership</h3><p class="org">Ulyanovsk State University, Russia</p></div></li>
+    <li><span class="yr">2005</span><div><h3>B.Tech — Electronics &amp; Communication</h3><p class="org">Dr. A.P.J. Abdul Kalam Technical University, Lucknow, India</p></div></li>
+  </ul>
+</section>
+
+<style>
+.rec{padding-left:1.1em;margin:0}
+.rec li{padding:5px 0;max-width:68ch}
+footer{margin-top:8px;padding-top:20px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+</style>
+<section id="recognition">
+  <h2>Recognition &amp; engagement</h2>
+  <ul class="rec">
+    <li>Joint runner-up, DMU Doctoral College Poster Competition — <i>Human–AI Co-Leadership in VUCA Decision-Making</i></li>
+    <li>Session Chair, Session B-VII: Big Data &amp; Data Science IV — IEEE ACDSA 2026</li>
+    <li>Oral presentation, IEEE ACDSA 2026, Boracay Island, Philippines</li>
+    <li>Paper presentation, IEEE IITCEE 2026, Bengaluru, India</li>
+    <li>DMU Creative &amp; Participatory Inquiry Winter School, 2026</li>
+    <li>The Art of Storytelling — IESE Business School</li>
+  </ul>
+  <h3 style="font-size:19px;margin:24px 0 8px">Professional affiliations</h3>
+  <ul class="rec">
+    <li>Member, British Academy of Management</li>
+    <li>Member, JSM</li>
+    <li>Member, UK Academic Analytics Forum</li>
+  </ul>
+  <h3 style="font-size:19px;margin:24px 0 8px">Certifications</h3>
+  <ul class="rec">
+    <li>Google Data Analytics Professional Certificate</li>
+    <li>Applied Data Science with Python</li>
+    <li>Advanced RAG, LLM and Local AI</li>
+    <li>Business Analytics with Excel</li>
+    <li>Data Visualisation Certificate</li>
+  </ul>
+  <p style="margin-top:22px">I welcome conversations about research collaboration on human–AI decision-making, explainable AI and decision governance. You can reach me at tn.gangwar [at] gmail [dot] com or through <a href="https://www.linkedin.com/in/tejgangwar/">LinkedIn</a>.</p>
+  <footer>© 2026 Tej N. Gangwar · Leicester Castle Business School, De Montfort University</footer>
+</section>
+</main>
+</div>
+</body>
+</html>
